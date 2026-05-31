@@ -1,0 +1,14 @@
+{
+  "sessionCount": 4,
+  "recurring": [
+    { "item": "hackathon prototype", "count": 4, "resolved": 0, "note": "Appeared every session this month. Still open." },
+    { "item": "memoir draft", "count": 3, "resolved": 0, "note": "3 sessions, never started." },
+    { "item": "production bug", "count": 2, "resolved": 2, "note": "Appeared twice. Resolved within 10 minutes both times — probably not real urgency." }
+  ],
+  "lastSession": {
+    "date": "2025-05-25",
+    "dumpCount": 7,
+    "keptCount": 3,
+    "duckedCount": 4
+  }
+}

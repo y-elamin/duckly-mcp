@@ -1,0 +1,74 @@
+{
+  "weekOf": "2026-05-18",
+  "plannedTasks": [
+    {
+      "id": "memoir-draft",
+      "task": "Write first draft of memoir to unemployment",
+      "priority": "high",
+      "goalPaths": ["q-portfolio", "q-pov", "lt-creative", "lt-teach"],
+      "status": "missed"
+    },
+    {
+      "id": "plugin-designers",
+      "task": "Talk to 5 designers about the plugin",
+      "priority": "high",
+      "goalPaths": ["q-portfolio", "q-freelance", "lt-creative", "lt-passive", "lt-savings"],
+      "status": "missed"
+    },
+    {
+      "id": "sevde-necklace",
+      "task": "Buy necklace for Sevde",
+      "priority": "high",
+      "goalPaths": ["q-sevde", "lt-partner"],
+      "status": "missed"
+    },
+    {
+      "id": "work-wrap",
+      "task": "Wrap up important work tasks before the long weekend",
+      "priority": "medium",
+      "goalPaths": ["q-job", "lt-savings"],
+      "status": "completed"
+    },
+    {
+      "id": "meet-people",
+      "task": "Meet 1-2 people",
+      "priority": "low",
+      "goalPaths": ["lt-social"],
+      "status": "completed"
+    },
+    {
+      "id": "prayed-streaks",
+      "task": "Add streak system and motivating prayer notifications in Prayed",
+      "priority": "medium",
+      "goalPaths": ["q-freelance", "q-pov", "lt-passive", "lt-creative"],
+      "status": "missed"
+    },
+    {
+      "id": "tree-auth",
+      "task": "Build the tree thing and basic auth for one person",
+      "priority": "low",
+      "goalPaths": ["q-freelance", "lt-passive"],
+      "status": "missed"
+    },
+    {
+      "id": "reliq-photo-parsing",
+      "task": "Improve Reliq photo albums and image parsing",
+      "priority": "medium",
+      "goalPaths": ["q-freelance", "lt-passive", "lt-savings"],
+      "status": "completed"
+    }
+  ],
+  "completedTasks": ["work-wrap", "meet-people", "reliq-photo-parsing"],
+  "missedTasks": ["memoir-draft", "plugin-designers", "sevde-necklace", "prayed-streaks", "tree-auth"],
+  "reason": "work-heavy week / distraction / low clarity",
+  "impactedGoalPaths": [
+    "q-portfolio",
+    "q-pov",
+    "q-sevde",
+    "q-freelance",
+    "lt-creative",
+    "lt-teach",
+    "lt-partner",
+    "lt-passive"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "clusters": [
+    { "id": "deep-creative", "examples": ["memoir", "writing", "portfolio"], "guessVsActual": 3.0, "note": "deep creative work runs ~3x the guess" },
+    { "id": "code-feature",  "examples": ["tree thing", "photo parsing", "streak system"], "guessVsActual": 2.0, "note": "feature work runs ~2x" },
+    { "id": "comms",         "examples": ["designer outreach", "feedback"], "guessVsActual": 1.5, "note": "outreach drifts ~1.5x" },
+    { "id": "errand",        "examples": ["necklace", "buy gift"], "guessVsActual": 1.0, "note": "errands are accurate" },
+    { "id": "social",        "examples": ["meet people", "hike"], "guessVsActual": 1.0, "note": "social is accurate" }
+  ]
+}

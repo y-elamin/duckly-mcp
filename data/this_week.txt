@@ -1,0 +1,8 @@
+- Write first draft of memoir to unemployment, publish by Wed May 20
+- Meet 1-2 people
+- Buy necklace for Sevde
+- Wrap up important work tasks before the long weekend
+- Add streak system + motivating prayer notifications + a place to remember Duas (Prayed)
+- Build the tree thing + some version of auth, maybe for one person
+- Improve Reliq photo albums; make sure it parses images correctly; add people to test
+- Talk to 5 designers about the plugin, get feedback, decide next move

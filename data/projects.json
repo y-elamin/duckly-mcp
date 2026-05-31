@@ -1,0 +1,7 @@
+[
+  { "id": "p-memoir",  "label": "Memoir-to-unemployment first draft",        "deadline": "2026-05-20", "status": "behind",      "ladder": ["q-portfolio", "q-pov"] },
+  { "id": "p-prayed",  "label": "Prayed: streak system + Dua reminders",      "deadline": "2026-05-31", "status": "in-progress", "ladder": ["q-freelance", "q-pov"] },
+  { "id": "p-reliq",   "label": "Reliq: fix family-photo image parsing",      "deadline": "2026-06-07", "status": "in-progress", "ladder": ["q-freelance"] },
+  { "id": "p-plugin",  "label": "Plugin: get feedback from 5 designers",      "deadline": "2026-05-30", "status": "not-started", "ladder": ["q-portfolio", "q-freelance"] },
+  { "id": "p-tree",    "label": "Family-tree app: basic auth for 1 user",     "deadline": "2026-06-14", "status": "not-started", "ladder": ["q-freelance"] }
+]

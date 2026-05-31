@@ -1,0 +1,22 @@
+{
+  "longTerm": [
+    { "id": "lt-creative",   "label": "Be creatively active" },
+    { "id": "lt-savings",    "label": "Have more savings and investments" },
+    { "id": "lt-social",     "label": "Have a great active social circle" },
+    { "id": "lt-health",     "label": "Have great health and diet" },
+    { "id": "lt-teach",      "label": "Teach / educate" },
+    { "id": "lt-partner",    "label": "Be a great partner" },
+    { "id": "lt-passive",    "label": "Facilitate passive income sources" }
+  ],
+  "quarterly": [
+    { "id": "q-job",       "label": "Land a new full-time product/UX design job (remote, creative)", "ladder": ["lt-creative", "lt-savings"] },
+    { "id": "q-portfolio", "label": "Rebuild portfolio to feel 'wow' again",                          "ladder": ["lt-creative", "lt-teach"] },
+    { "id": "q-apply",     "label": "Apply to 100 solid jobs, land 3 interviews",                     "ladder": ["lt-savings"] },
+    { "id": "q-freelance", "label": "3 freelance/contract gigs + side-income seeds",                  "ladder": ["lt-passive", "lt-savings"] },
+    { "id": "q-etsy",      "label": "10 Etsy listings, keep momentum",                                "ladder": ["lt-passive"] },
+    { "id": "q-pov",       "label": "Document design POV on Instagram",                               "ladder": ["lt-creative", "lt-teach"] },
+    { "id": "q-gym",       "label": "Gym 4-5x/week + running 2x/week (marathon prep)",                "ladder": ["lt-health"] },
+    { "id": "q-german",    "label": "German: 3 YT videos/week, B1 long-run",                          "ladder": ["lt-teach"] },
+    { "id": "q-sevde",     "label": "1 intentional date/week with Sevde",                             "ladder": ["lt-partner"] }
+  ]
+}

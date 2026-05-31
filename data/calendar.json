@@ -1,0 +1,13 @@
+{
+  "weekOf": "2026-05-25",
+  "existing": [
+    { "title": "Daily standup",        "day": "Mon", "start": "09:30", "end": "10:00" },
+    { "title": "Daily standup",        "day": "Tue", "start": "09:30", "end": "10:00" },
+    { "title": "1:1 with manager",     "day": "Tue", "start": "14:00", "end": "14:30" },
+    { "title": "Daily standup",        "day": "Wed", "start": "09:30", "end": "10:00" },
+    { "title": "Team sync",            "day": "Wed", "start": "11:00", "end": "12:00" },
+    { "title": "Gym",                  "day": "Mon", "start": "18:00", "end": "19:30" },
+    { "title": "Gym",                  "day": "Wed", "start": "18:00", "end": "19:30" }
+  ],
+  "longWeekend": ["Fri", "Sat", "Sun"]
+}
